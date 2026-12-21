@@ -1,0 +1,9 @@
+*.weights
+*.zip
+*.log
+.ipynb_checkpoints/
+darknet/
+data/*
+!data/README.md
+backup*/
+.env
